@@ -1,3 +1,8 @@
+# 特约赞助
+[超实惠机场](https://d222.d222.xyz/register?code=rc9pidAK)   [最稳定机场](https://www.beupisp.com/register?code=SNv4qxwq)
+[作者油管频道](https://www.youtube.com/@SHITOUGE)
+[TG粉丝群](https://t.me/ROTOGE)
+[新代码发布群](https://t.me/ROTOGEGE)
 # CF APEX · IP 优选控制台
 
 **一套自托管的 Cloudflare 边缘网络控制台：面板负责下发策略，桌面端与手机端负责真实测速。**
